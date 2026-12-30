@@ -40,7 +40,7 @@
     e.preventDefault();
     try {
       const data = await (await fetch(a.getAttribute('href'))).blob();
-      await saver.save({ filename: 'Bdoor-Alkathiri-CV.pdf', data });
+      await saver.save({ filename: 'Bdoor_Alkathiri_Software_Engineer.pdf', data });
     } catch { say('The CV was not saved. Try again.'); }
   }));
 }
